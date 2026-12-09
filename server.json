@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gabrielmahia/fomu-mcp",
   "description": "Kenya government form guides: checklists, draft letters, eCitizen, Huduma, timelines. Sample data.",
   "repository": {
